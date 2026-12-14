@@ -57,7 +57,7 @@ opa:
   enabled: true
   image:
     repository: openpolicyagent/opa
-    tag: "0.69.0-static"
+    tag: "1.23.2-static"
     pullPolicy: IfNotPresent
   # When opa.enabled=true, porthole talks to the sidecar via localhost.
   # Override if pointing at an external OPA service.
